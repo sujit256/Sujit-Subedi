@@ -1,0 +1,52 @@
+[
+  {
+    "title": "HTML",
+    "imageSrc": "skills/html.png"
+  },
+  {
+    "title": "CSS",
+    "imageSrc": "skills/css.png"
+  },
+  {
+    "title": "Javascript",
+    "imageSrc": "skills/javascript.png"
+  },
+  {
+    "title": "Typescript",
+    "imageSrc": "skills/typesrcipt.png"
+  },
+  {
+    "title": "React.js",
+    "imageSrc": "skills/react.png"
+  },
+  {
+    "title": "Next.js",
+    "imageSrc": "skills/next.png"
+  },
+  {
+    "title": "Node.js",
+    "imageSrc": "skills/node.png"
+  },
+   {
+    "title": "Express",
+    "imageSrc": "skills/express.png"
+  },
+   {
+    "title": "MongoDB",
+    "imageSrc": "skills/mongodb.png"
+  },
+   {
+    "title": "tailwind",
+    "imageSrc": "skills/tailwind.png"
+  },
+   {
+    "title": "SQL",
+    "imageSrc": "skills/sql.png"
+  },
+   {
+    "title": "Redux",
+    "imageSrc": "skills/redux.png"
+  }
+  
+
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "title": "WorldWave",
+    "imageSrc": "projects/worldwave.png",
+    "description": "WorldWave is a global language exchange platform that allows users to connect with people worldwide for language practice through real-time chat and video communication and Language Quiz feature to learn language through Quiz.",
+    "skills": [
+      "React",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "StreamChat",
+      "DaisyUI",
+      "Tanstack Query",
+      "Zustand"
+    ],
+    "demo": "https://worldwave.onrender.com/",
+    "source": "https://github.com/sujit256/WorldWave"
+  },
+  {
+    "title": "MeroStore",
+    "imageSrc": "projects/merostore.png",
+    "description": "MeroStore is a full-stack e-commerce application where users can browse products, manage carts, and place orders, while admins can manage products and orders through a dashboard.",
+    "skills": [
+      "React",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "Redux toolkit",
+      "Shadcn UI"
+    ],
+    "demo": "https://merostore.onrender.com/",
+    "source": "https://github.com/sujit256/Merostore"
+  }
+]
